@@ -128,30 +128,30 @@
             .row.justify-content-center.mb-3
               .col-6.col-sm-4.col-xl-5
                 img.imgw-95(src='@/assets/curso/tema6/13.svg' alt='')
-            h5.text-center Descripción breve del período evaluado 
-            p.text-center Contextualiza el reporte indicando el período analizado y los aspectos relevantes para comprender los resultados.  
-            p.mb-0.text-center #[strong Ejemplo]: el informe presenta el desempeño de la atención digital durante el primer trimestre, considerando consultas y solicitudes recibidas. 
+            h5.text-left Descripción breve del período evaluado 
+            p.text-left Contextualiza el reporte indicando el período analizado y los aspectos relevantes para comprender los resultados.  
+            p.mb-0.text-left #[strong Ejemplo]: el informe presenta el desempeño de la atención digital durante el primer trimestre, considerando consultas y solicitudes recibidas. 
           .tarjeta.tarjeta--blanca.p-4.pt-5.bg-sistema-h
             .row.justify-content-center.mb-3
               .col-6.col-sm-4.col-xl-5
                 img.imgw-95(src='@/assets/curso/tema6/14.svg' alt='')
-            h5.text-center Presentación visual de indicadores relevantes 
-            p.text-center Organiza los principales indicadores mediante gráficos, tablas o recursos visuales que facilitan su lectura y comparación.  
-            p.mb-0.text-center #[strong Ejemplo]: un tablero muestra el tiempo de respuesta, satisfacción del cliente y solicitudes resueltas durante el mes. 
+            h5.text-left Presentación visual de indicadores relevantes 
+            p.text-left Organiza los principales indicadores mediante gráficos, tablas o recursos visuales que facilitan su lectura y comparación.  
+            p.mb-0.text-left #[strong Ejemplo]: un tablero muestra el tiempo de respuesta, satisfacción del cliente y solicitudes resueltas durante el mes. 
           .tarjeta.tarjeta--blanca.p-4.pt-5.bg-sistema-h
             .row.justify-content-center.mb-3
               .col-6.col-sm-4.col-xl-5
                 img.imgw-95(src='@/assets/curso/tema6/15.svg' alt='')
-            h5.text-center Interpretación argumentada de variaciones 
-            p.text-center Explica los cambios identificados en los indicadores, relacionándolos con datos, situaciones o factores que permitan comprender su comportamiento. 
-            p.mb-0.text-center #[strong Ejemplo]: el aumento del tiempo de respuesta se relaciona con un incremento de solicitudes durante una campaña. 
+            h5.text-left Interpretación argumentada de variaciones 
+            p.text-left Explica los cambios identificados en los indicadores, relacionándolos con datos, situaciones o factores que permitan comprender su comportamiento. 
+            p.mb-0.text-left #[strong Ejemplo]: el aumento del tiempo de respuesta se relaciona con un incremento de solicitudes durante una campaña. 
           .tarjeta.tarjeta--blanca.p-4.pt-5.bg-sistema-h
             .row.justify-content-center.mb-3
               .col-6.col-sm-4.col-xl-5
                 img.imgw-95(src='@/assets/curso/tema6/16.svg' alt='')
-            h5.text-center Propuestas de acción fundamentadas 
-            p.text-center Formula acciones de mejora sustentadas en los resultados e interpretaciones obtenidas, orientando la toma de decisiones.  
-            p.mb-0.text-center #[strong Ejemplo]: redistribuir asesores hacia el canal con mayor demanda para reducir los tiempos de respuesta. 
+            h5.text-left Propuestas de acción fundamentadas 
+            p.text-left Formula acciones de mejora sustentadas en los resultados e interpretaciones obtenidas, orientando la toma de decisiones.  
+            p.mb-0.text-left #[strong Ejemplo]: redistribuir asesores hacia el canal con mayor demanda para reducir los tiempos de respuesta. 
       .col-lg-4.d-none.d-xl-block
         figure
           img.imgw-324(src='@/assets/curso/tema6/17.png', alt='')

@@ -77,13 +77,13 @@
     .row.justify-content-center.align-items-center.z-2.mb-4
       .col-xl-8
         TabsA.color-acento-botones.custom-tabs.mb-4.mb-lg-0
-          .tarjeta.p-4.bg-secundario-s5.py-5(titulo="CRM <em>(Customer Relationship Management)</em>: ")
+          .tarjeta.p-4.bg-secundario-s5.py-5(titulo="CRM <em>(Customer Relationship Management)</em>")
             p.mb-0 Almacena información de clientes, historial de compras, preferencias y solicitudes de servicio. Estos datos permiten segmentar clientes, personalizar promociones y fortalecer las estrategias de fidelización. 
-          .tarjeta.p-4.bg-secundario-s5.py-5(titulo="ERP <em>(Enterprise Resource Planning)</em>: ")
+          .tarjeta.p-4.bg-secundario-s5.py-5(titulo="ERP <em>(Enterprise Resource Planning)</em>")
             p.mb-0 Integra información sobre inventarios, órdenes de compra, facturación y pagos. Su análisis facilita la planificación de la producción, el control de existencias y la optimización de los recursos.
-          .tarjeta.p-4.bg-secundario-s5.py-5(titulo="Datos operativos y financieros: ")
+          .tarjeta.p-4.bg-secundario-s5.py-5(titulo="Datos operativos y financieros")
             p.mb-0 Incluyen costos, gastos, ingresos y balances. Son utilizados para evaluar el desempeño financiero, controlar recursos y apoyar la planeación estratégica de la organización.  
-          .tarjeta.p-4.bg-secundario-s5.py-5(titulo="Interacciones de atención al cliente: ")
+          .tarjeta.p-4.bg-secundario-s5.py-5(titulo="Interacciones de atención al cliente")
             p.mb-0 Comprenden correos electrónicos, #[em chats], llamadas y #[em tickets] de soporte. Su análisis permite identificar oportunidades de mejora, optimizar los procesos de atención y aumentar la satisfacción del cliente. 
       .col-sm-6.col-lg-4.d-none.d-xl-block
         figure
@@ -187,7 +187,7 @@
         h3.titulo-con-imagen__texto Ciclo de vida del dato 
 
     .rounded-4.p-4.py-3.mb-4.z-2.bg-primario-p5
-      p.mb-0.text-center El ciclo de vida del dato incluye cinco etapas fundamentales: 
+      p.mb-0.text-left El ciclo de vida del dato incluye cinco etapas fundamentales: 
 
     .row.justify-content-center.align-items-center.z-2.mb-4.mb-lg-5
       .col-lg-8
@@ -196,32 +196,32 @@
             .row.justify-content-center.mb-3
               .col-6.col-sm-4.col-xl-5
                 img.imgw-95(src='@/assets/curso/tema1/16.svg' alt='')
-            h5.text-center Recopilación
-            p.mb-0.text-center Consiste en obtener datos relevantes desde diferentes fuentes, como interacciones con clientes, formularios, redes sociales, canales digitales, sistemas empresariales y transacciones, procurando que sean pertinentes para los objetivos establecidos. 
+            h5.text-left Recopilación
+            p.mb-0.text-left Consiste en obtener datos relevantes desde diferentes fuentes, como interacciones con clientes, formularios, redes sociales, canales digitales, sistemas empresariales y transacciones, procurando que sean pertinentes para los objetivos establecidos. 
           .tarjeta.tarjeta--blanca.p-4.pt-5.bg-sistema-h
             .row.justify-content-center.mb-3
               .col-6.col-sm-4.col-xl-5
                 img.imgw-95(src='@/assets/curso/tema1/16.svg' alt='')
-            h5.text-center Almacenamiento
-            p.mb-0.text-center Organiza y conserva los datos en sistemas, bases de datos o plataformas tecnológicas que facilitan su disponibilidad, consulta y protección, aplicando condiciones adecuadas de seguridad, acceso y conservación. 
+            h5.text-left Almacenamiento
+            p.mb-0.text-left Organiza y conserva los datos en sistemas, bases de datos o plataformas tecnológicas que facilitan su disponibilidad, consulta y protección, aplicando condiciones adecuadas de seguridad, acceso y conservación. 
           .tarjeta.tarjeta--blanca.p-4.pt-5.bg-sistema-h
             .row.justify-content-center.mb-3
               .col-6.col-sm-4.col-xl-5
                 img.imgw-95(src='@/assets/curso/tema1/16.svg' alt='')
-            h5.text-center Análisis
-            p.mb-0.text-center Examina e interpreta los datos mediante técnicas y herramientas que permiten identificar patrones, tendencias, relaciones y comportamientos, transformándolos en información útil para apoyar decisiones y mejorar la atención al cliente. 
+            h5.text-left Análisis
+            p.mb-0.text-left Examina e interpreta los datos mediante técnicas y herramientas que permiten identificar patrones, tendencias, relaciones y comportamientos, transformándolos en información útil para apoyar decisiones y mejorar la atención al cliente. 
           .tarjeta.tarjeta--blanca.p-4.pt-5.bg-sistema-h
             .row.justify-content-center.mb-3
               .col-6.col-sm-4.col-xl-5
                 img.imgw-95(src='@/assets/curso/tema1/16.svg' alt='')
-            h5.text-center Explotación
-            p.mb-0.text-center Utiliza los datos analizados para generar conocimiento, apoyar decisiones, personalizar la atención, anticipar necesidades y alimentar soluciones de inteligencia artificial que contribuyan a mejorar los procesos y la experiencia del cliente. 
+            h5.text-left Explotación
+            p.mb-0.text-left Utiliza los datos analizados para generar conocimiento, apoyar decisiones, personalizar la atención, anticipar necesidades y alimentar soluciones de inteligencia artificial que contribuyan a mejorar los procesos y la experiencia del cliente. 
           .tarjeta.tarjeta--blanca.p-4.pt-5.bg-sistema-h
             .row.justify-content-center.mb-3
               .col-6.col-sm-4.col-xl-5
                 img.imgw-95(src='@/assets/curso/tema1/16.svg' alt='')
-            h5.text-center Depuración
-            p.mb-0.text-center Revisa y corrige los datos recopilados para identificar registros duplicados, incompletos, incorrectos o inconsistentes, mejorando su calidad y confiabilidad antes de utilizarlos en análisis, decisiones o soluciones basadas en inteligencia artificial. 
+            h5.text-left Depuración
+            p.mb-0.text-left Revisa y corrige los datos recopilados para identificar registros duplicados, incompletos, incorrectos o inconsistentes, mejorando su calidad y confiabilidad antes de utilizarlos en análisis, decisiones o soluciones basadas en inteligencia artificial. 
       .col-lg-4.d-none.d-lg-block
         figure
           img.imgw-324(src='@/assets/curso/tema1/21.png', alt='')

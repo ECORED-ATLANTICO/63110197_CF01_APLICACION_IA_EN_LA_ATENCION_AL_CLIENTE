@@ -66,25 +66,26 @@
                 th Valor estratégico 
             tbody
               tr(style="background-color: #E8EFFE")
-                td #[strong Tasa de conversión] 
+                td Tasa de conversión
                 td % de usuarios que realizan acción deseada 
                 td (Conversiones / Visitantes) x 100 
                 td 8 % de visitantes compran 
                 td Medir efectividad del sitio. 
               tr
-                td #[strong CAC] 
+                td CAC
                 td Costo de adquirir un cliente
                 td Inversión / Nuevos clientes 
                 td $5.000 / 250 clientes = $20 
                 td Evaluar eficiencia de inversión. 
+              
               tr(style="background-color: #E8EFFE")
-                td #[strong CPA] 
+                td CPA
                 td Costo por acción 
                 td Inversión / Acciones 
                 td $2.000 / 400 #[em leads]. 
                 td Medir rentabilidad de campañas. 
               tr
-                td #[strong CLV] 
+                td CLV 
                 td Valor total que un cliente genera durante su relación con la empresa 
                 td Ingresos promedio x tiempo de relación 
                 td Cliente genera $300 en 2 años 
@@ -129,7 +130,7 @@
           img(src="@/assets/curso/tema4/10.svg", alt="")
 
     .bg-secundario-s5.p-4.rounded-4.py-3.mb-4.z-2
-      p.mb-0.text-center La interpretación del ROI se da de la siguiente manera: 
+      p.mb-0.text-left La interpretación del ROI se da de la siguiente manera: 
 
     .row.justify-content-center.align-items-center.mb-4.z-2
       .col-sm-9.col-lg-6.col-xl-4
@@ -236,23 +237,23 @@
                 th Ejemplo práctico 
             tbody
               tr(style="background-color: #E8EFFE")
-                td #[strong Pruebas A/B] 
+                td Pruebas A/B
                 td Comparación de dos versiones de una página 
                 td Aumento de conversión 
                 td Cambio de botón rojo a verde mejora 5 % conversiones
               tr
-                td #[strong Segmentación avanzada] 
+                td Segmentación avanzada 
                 td Ajuste de públicos objetivos 
                 td Reducción de CAC 
                 td Enfocar anuncios en clientes recurrentes 
 
               tr(style="background-color: #E8EFFE")
-                td #[strong Mejora UX] 
+                td Mejora UX
                 td Optimización de navegación y velocidad 
                 td Disminución de rebote 
                 td Reducir tiempo de carga a 2 segundos
               tr
-                td #[strong Automatización]
+                td Automatización
                 td Uso de herramientas CRM y #[em email marketing] 
                 td Mayor eficiencia y retención 
                 td #[em Emails] automatizados post-compra 

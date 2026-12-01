@@ -129,22 +129,23 @@
                 th Acción estratégica 
             tbody
               tr(style="background-color: #E8EFFE")
-                td #[strong Tasa de conversión]
+                td Tasa de conversión
                 td % de visitantes que realizan la acción deseada 
                 td 7.5 % de visitantes compran 
                 td Mejorar #[em landing page] y experiencia de usuario
               tr
-                td #[strong #[em Leads] generados]
+                td #[em Leads] generados
                 td Número de registros de clientes potenciales 
                 td 300 #[em leads] capturados por formulario 
                 td Campañas de seguimiento y #[em lead nurturing] 
+              
               tr(style="background-color: #E8EFFE")
-                td #[strong Carrito abandonado]
+                td Carrito abandonado
                 td % de usuarios que no completan la compra 
                 td 25 % de carritos abandonados 
                 td Envío de recordatorios y ofertas 
               tr
-                td #[strong Descargas]
+                td Descargas
                 td Número de recursos descargados 
                 td 500 #[em ebooks] descargados 
                 td Optimizar contenido gratuito para captación 
