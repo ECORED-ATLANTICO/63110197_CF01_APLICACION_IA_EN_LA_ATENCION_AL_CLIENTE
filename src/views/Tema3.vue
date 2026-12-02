@@ -51,8 +51,8 @@
     .titulo-sexto.color-acento-contenido.mb-4.z-2
       h5 Figura 3.
       span Tipos de KPI web
-    img.d-sm-none.z-2(data-aos="fade-up", src="@/assets/curso/tema3/5-mob.png", alt="La figura presenta una clasificación de indicadores clave de desempeño (KPI) utilizados para medir y analizar los resultados de sitios web y estrategias digitales. Estos indicadores permiten evaluar aspectos relacionados con la atracción de visitantes, su interacción con los contenidos, el cumplimiento de objetivos comerciales y el desempeño de las campañas. Su análisis facilita identificar oportunidades de mejora, optimizar las acciones digitales y apoyar la toma de decisiones orientadas a fortalecer la experiencia y relación con el cliente. ")
-    img.d-none.d-sm-block.z-2(data-aos="fade-up", src="@/assets/curso/tema3/5.png", alt="La figura presenta una clasificación de indicadores clave de desempeño (KPI) utilizados para medir y analizar los resultados de sitios web y estrategias digitales. Estos indicadores permiten evaluar aspectos relacionados con la atracción de visitantes, su interacción con los contenidos, el cumplimiento de objetivos comerciales y el desempeño de las campañas. Su análisis facilita identificar oportunidades de mejora, optimizar las acciones digitales y apoyar la toma de decisiones orientadas a fortalecer la experiencia y relación con el cliente. ")
+    img.d-sm-none.z-2(data-aos="fade-up", src="@/assets/curso/tema3/5-mob.svg", alt="La figura presenta una clasificación de indicadores clave de desempeño (KPI) utilizados para medir y analizar los resultados de sitios web y estrategias digitales. Estos indicadores permiten evaluar aspectos relacionados con la atracción de visitantes, su interacción con los contenidos, el cumplimiento de objetivos comerciales y el desempeño de las campañas. Su análisis facilita identificar oportunidades de mejora, optimizar las acciones digitales y apoyar la toma de decisiones orientadas a fortalecer la experiencia y relación con el cliente. ")
+    img.d-none.d-sm-block.z-2(data-aos="fade-up", src="@/assets/curso/tema3/5.svg", alt="La figura presenta una clasificación de indicadores clave de desempeño (KPI) utilizados para medir y analizar los resultados de sitios web y estrategias digitales. Estos indicadores permiten evaluar aspectos relacionados con la atracción de visitantes, su interacción con los contenidos, el cumplimiento de objetivos comerciales y el desempeño de las campañas. Su análisis facilita identificar oportunidades de mejora, optimizar las acciones digitales y apoyar la toma de decisiones orientadas a fortalecer la experiencia y relación con el cliente. ")
 
     separador
 
@@ -78,8 +78,8 @@
     .titulo-sexto.color-acento-contenido.mb-4.z-2
       h5 Figura 4.
       span Tipos de tráfico 
-    img.mb-5.d-sm-none.z-2(data-aos="fade-up", src="@/assets/curso/tema3/9-mob.png", alt="La figura presenta las principales formas en que los usuarios pueden llegar a un sitio web o plataforma digital. Mediante una clasificación visual, diferencia las visitas generadas por buscadores, anuncios, acceso directo y enlaces provenientes de otros sitios. Esta información permite comprender el origen del tráfico digital, analizar el comportamiento de los usuarios y evaluar qué canales contribuyen a atraer clientes potenciales, apoyando la toma de decisiones y el mejoramiento de las estrategias de atención y comunicación digital.")
-    img.mb-5.d-none.d-sm-block.z-2(data-aos="fade-up", src="@/assets/curso/tema3/9.png", alt="La figura presenta las principales formas en que los usuarios pueden llegar a un sitio web o plataforma digital. Mediante una clasificación visual, diferencia las visitas generadas por buscadores, anuncios, acceso directo y enlaces provenientes de otros sitios. Esta información permite comprender el origen del tráfico digital, analizar el comportamiento de los usuarios y evaluar qué canales contribuyen a atraer clientes potenciales, apoyando la toma de decisiones y el mejoramiento de las estrategias de atención y comunicación digital.")
+    img.mb-5.d-sm-none.z-2(data-aos="fade-up", src="@/assets/curso/tema3/9-mob.svg", alt="La figura presenta las principales formas en que los usuarios pueden llegar a un sitio web o plataforma digital. Mediante una clasificación visual, diferencia las visitas generadas por buscadores, anuncios, acceso directo y enlaces provenientes de otros sitios. Esta información permite comprender el origen del tráfico digital, analizar el comportamiento de los usuarios y evaluar qué canales contribuyen a atraer clientes potenciales, apoyando la toma de decisiones y el mejoramiento de las estrategias de atención y comunicación digital.")
+    img.mb-5.d-none.d-sm-block.z-2(data-aos="fade-up", src="@/assets/curso/tema3/9.svg", alt="La figura presenta las principales formas en que los usuarios pueden llegar a un sitio web o plataforma digital. Mediante una clasificación visual, diferencia las visitas generadas por buscadores, anuncios, acceso directo y enlaces provenientes de otros sitios. Esta información permite comprender el origen del tráfico digital, analizar el comportamiento de los usuarios y evaluar qué canales contribuyen a atraer clientes potenciales, apoyando la toma de decisiones y el mejoramiento de las estrategias de atención y comunicación digital.")
     
     .row.justify-content-center.align-items-center.mb-4.mb-lg-5.z-2
       .col-sm-8.col-lg-4.d-none.d-lg-block
@@ -175,7 +175,7 @@
               figure
                 img(src="@/assets/curso/tema2/3.png", alt="")
       .col-lg-6
-        p Con esta información, ajusta campañas pagadas, mejora páginas de aterrizaje y optimiza la oferta de contenido gratuito para aumentar la conversión de visitantes en #[em leads] y clientes. 
+        p Estos resultados permiten evaluar la efectividad de las estrategias de #[em marketing] digital, optimizar las campañas y orientar los recursos hacia los canales que generen mayores conversiones y oportunidades comerciales. 
         .bg-audio.rounded-4.p-4
           .row.align-items-center.justify-content-center
             .col-8.col-sm-3
